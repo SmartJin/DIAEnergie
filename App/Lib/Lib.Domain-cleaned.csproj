@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Lib.Domain</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="DIAEnergie.csdl" />
+    <None Remove="DIAEnergie.msl" />
+    <None Remove="DIAEnergie.ssdl" />
+    <EmbeddedResource Include="DIAEnergie.csdl" LogicalName="DIAEnergie.csdl" />
+    <EmbeddedResource Include="DIAEnergie.msl" LogicalName="DIAEnergie.msl" />
+    <EmbeddedResource Include="DIAEnergie.ssdl" LogicalName="DIAEnergie.ssdl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+  </ItemGroup>
+</Project>

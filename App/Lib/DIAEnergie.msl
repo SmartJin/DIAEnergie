@@ -1,0 +1,919 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2008/09/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="ModelStoreContainer" CdmEntityContainer="DIAEEntities">
+    <EntitySetMapping Name="DIAE_privfunc_lang">
+      <EntityTypeMapping TypeName="Model.DIAE_privfunc_lang">
+        <MappingFragment StoreEntitySet="DIAE_privfunc_lang">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="lang_id" ColumnName="lang_id" />
+          <ScalarProperty Name="func_id" ColumnName="func_id" />
+          <ScalarProperty Name="func_lang_id" ColumnName="func_lang_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_privfuncmap">
+      <EntityTypeMapping TypeName="Model.DIAE_privfuncmap">
+        <MappingFragment StoreEntitySet="DIAE_privfuncmap">
+          <ScalarProperty Name="lev_id" ColumnName="lev_id" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="func_id" ColumnName="func_id" />
+          <ScalarProperty Name="grp_id" ColumnName="grp_id" />
+          <ScalarProperty Name="funcmap_id" ColumnName="funcmap_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_privgrp">
+      <EntityTypeMapping TypeName="Model.DIAE_privgrp">
+        <MappingFragment StoreEntitySet="DIAE_privgrp">
+          <ScalarProperty Name="menu" ColumnName="menu" />
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="grp_id" ColumnName="grp_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_privgrphiermap">
+      <EntityTypeMapping TypeName="Model.DIAE_privgrphiermap">
+        <MappingFragment StoreEntitySet="DIAE_privgrphiermap">
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+          <ScalarProperty Name="grp_id" ColumnName="grp_id" />
+          <ScalarProperty Name="grp_hier_id" ColumnName="grp_hier_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_privusergrp">
+      <EntityTypeMapping TypeName="Model.DIAE_privusergrp">
+        <MappingFragment StoreEntitySet="DIAE_privusergrp">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="grp_id" ColumnName="grp_id" />
+          <ScalarProperty Name="uid" ColumnName="uid" />
+          <ScalarProperty Name="usergrp_id" ColumnName="usergrp_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_slog">
+      <EntityTypeMapping TypeName="Model.DIAE_slog">
+        <MappingFragment StoreEntitySet="DIAE_slog">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="msg" ColumnName="msg" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="sid" ColumnName="sid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_script">
+      <EntityTypeMapping TypeName="Model.DIAE_script">
+        <MappingFragment StoreEntitySet="DIAE_script">
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="script" ColumnName="script" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="scid" ColumnName="scid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_agusmap">
+      <EntityTypeMapping TypeName="Model.DIAE_agusmap">
+        <MappingFragment StoreEntitySet="DIAE_agusmap">
+          <ScalarProperty Name="ukid" ColumnName="ukid" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="aguid" ColumnName="aguid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="agid" ColumnName="agid" />
+          <ScalarProperty Name="uid" ColumnName="uid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_alarmgroup">
+      <EntityTypeMapping TypeName="Model.DIAE_alarmgroup">
+        <MappingFragment StoreEntitySet="DIAE_alarmgroup">
+          <ScalarProperty Name="notificationEnable" ColumnName="notificationEnable" />
+          <ScalarProperty Name="delay" ColumnName="delay" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="whatsapp" ColumnName="whatsapp" />
+          <ScalarProperty Name="app" ColumnName="app" />
+          <ScalarProperty Name="sms" ColumnName="sms" />
+          <ScalarProperty Name="email" ColumnName="email" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="agid" ColumnName="agid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_cty_lang">
+      <EntityTypeMapping TypeName="Model.DIAE_cty_lang">
+        <MappingFragment StoreEntitySet="DIAE_cty_lang">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="lang" ColumnName="lang" />
+          <ScalarProperty Name="code" ColumnName="code" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ebsty_lang">
+      <EntityTypeMapping TypeName="Model.DIAE_ebsty_lang">
+        <MappingFragment StoreEntitySet="DIAE_ebsty_lang">
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="lang_id" ColumnName="lang_id" />
+          <ScalarProperty Name="ebsty_id" ColumnName="ebsty_id" />
+          <ScalarProperty Name="ebstylang_id" ColumnName="ebstylang_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ebty_lang">
+      <EntityTypeMapping TypeName="Model.DIAE_ebty_lang">
+        <MappingFragment StoreEntitySet="DIAE_ebty_lang">
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="lang_id" ColumnName="lang_id" />
+          <ScalarProperty Name="ebty_id" ColumnName="ebty_id" />
+          <ScalarProperty Name="ebtylang_id" ColumnName="ebtylang_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_tp_lang">
+      <EntityTypeMapping TypeName="Model.DIAE_tp_lang">
+        <MappingFragment StoreEntitySet="DIAE_tp_lang">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="lang" ColumnName="lang" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="tpid" ColumnName="tpid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_uspgmap">
+      <EntityTypeMapping TypeName="Model.DIAE_uspgmap">
+        <MappingFragment StoreEntitySet="DIAE_uspgmap">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="pgid" ColumnName="pgid" />
+          <ScalarProperty Name="uid" ColumnName="uid" />
+          <ScalarProperty Name="upgid" ColumnName="upgid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_wl_lang">
+      <EntityTypeMapping TypeName="Model.DIAE_wl_lang">
+        <MappingFragment StoreEntitySet="DIAE_wl_lang">
+          <ScalarProperty Name="cdlang_id" ColumnName="cdlang_id" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="lang" ColumnName="lang" />
+          <ScalarProperty Name="wlid" ColumnName="wlid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_pg">
+      <EntityTypeMapping TypeName="Model.DIAE_pg">
+        <MappingFragment StoreEntitySet="DIAE_pg">
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+          <ScalarProperty Name="del" ColumnName="del" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="ph" ColumnName="ph" />
+          <ScalarProperty Name="pw" ColumnName="pw" />
+          <ScalarProperty Name="img" ColumnName="img" />
+          <ScalarProperty Name="pgnm" ColumnName="pgnm" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="pgid" ColumnName="pgid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_us">
+      <EntityTypeMapping TypeName="Model.DIAE_us">
+        <MappingFragment StoreEntitySet="DIAE_us">
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="log_pg" ColumnName="log_pg" />
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="dept" ColumnName="dept" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="em" ColumnName="em" />
+          <ScalarProperty Name="mp" ColumnName="mp" />
+          <ScalarProperty Name="cnm" ColumnName="cnm" />
+          <ScalarProperty Name="pw" ColumnName="pw" />
+          <ScalarProperty Name="unm" ColumnName="unm" />
+          <ScalarProperty Name="uid" ColumnName="uid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_udctrlprivmap">
+      <EntityTypeMapping TypeName="Model.DIAE_udctrlprivmap">
+        <MappingFragment StoreEntitySet="DIAE_udctrlprivmap">
+          <ScalarProperty Name="udgrpid" ColumnName="udgrpid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="grp_id" ColumnName="grp_id" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="hid" ColumnName="hid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_agouttagmap">
+      <EntityTypeMapping TypeName="Model.DIAE_agouttagmap">
+        <MappingFragment StoreEntitySet="DIAE_agouttagmap">
+          <ScalarProperty Name="agouttid" ColumnName="agouttid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="agid" ColumnName="agid" />
+          <ScalarProperty Name="control_value" ColumnName="control_value" />
+          <ScalarProperty Name="control_enable" ColumnName="control_enable" />
+          <ScalarProperty Name="tkid" ColumnName="tkid" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_agtagmap">
+      <EntityTypeMapping TypeName="Model.DIAE_agtagmap">
+        <MappingFragment StoreEntitySet="DIAE_agtagmap">
+          <ScalarProperty Name="almlv" ColumnName="almlv" />
+          <ScalarProperty Name="agtid" ColumnName="agtid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="agid" ColumnName="agid" />
+          <ScalarProperty Name="tkid" ColumnName="tkid" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_tag">
+      <EntityTypeMapping TypeName="Model.DIAE_tag">
+        <MappingFragment StoreEntitySet="DIAE_tag">
+          <ScalarProperty Name="untp" ColumnName="untp" />
+          <ScalarProperty Name="offset" ColumnName="offset" />
+          <ScalarProperty Name="scale" ColumnName="scale" />
+          <ScalarProperty Name="recalculate" ColumnName="recalculate" />
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+          <ScalarProperty Name="reserve2" ColumnName="reserve2" />
+          <ScalarProperty Name="reserve1" ColumnName="reserve1" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="search" ColumnName="search" />
+          <ScalarProperty Name="iuid" ColumnName="iuid" />
+          <ScalarProperty Name="sts" ColumnName="sts" />
+          <ScalarProperty Name="del" ColumnName="del" />
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="tbid" ColumnName="tbid" />
+          <ScalarProperty Name="ae" ColumnName="ae" />
+          <ScalarProperty Name="re" ColumnName="re" />
+          <ScalarProperty Name="rw" ColumnName="rw" />
+          <ScalarProperty Name="un" ColumnName="un" />
+          <ScalarProperty Name="sc" ColumnName="sc" />
+          <ScalarProperty Name="it" ColumnName="it" />
+          <ScalarProperty Name="su" ColumnName="su" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="rd" ColumnName="rd" />
+          <ScalarProperty Name="reg" ColumnName="reg" />
+          <ScalarProperty Name="eid" ColumnName="eid" />
+          <ScalarProperty Name="tagnm" ColumnName="tagnm" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_energytype">
+      <EntityTypeMapping TypeName="Model.DIAE_energytype">
+        <MappingFragment StoreEntitySet="DIAE_energytype">
+          <ScalarProperty Name="egy_order" ColumnName="egy_order" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="descr" ColumnName="descr" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="parent" ColumnName="parent" />
+          <ScalarProperty Name="egy_id" ColumnName="egy_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_loopmap">
+      <EntityTypeMapping TypeName="Model.DIAE_loopmap">
+        <MappingFragment StoreEntitySet="DIAE_loopmap">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="eid" ColumnName="eid" />
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+          <ScalarProperty Name="egy_id" ColumnName="egy_id" />
+          <ScalarProperty Name="is_loop" ColumnName="is_loop" />
+          <ScalarProperty Name="loop_id" ColumnName="loop_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_udloopmap">
+      <EntityTypeMapping TypeName="Model.DIAE_udloopmap">
+        <MappingFragment StoreEntitySet="DIAE_udloopmap">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="egy_id" ColumnName="egy_id" />
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+          <ScalarProperty Name="udloopmapid" ColumnName="udloopmapid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_udlooptagmap">
+      <EntityTypeMapping TypeName="Model.DIAE_udlooptagmap">
+        <MappingFragment StoreEntitySet="DIAE_udlooptagmap">
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="udlooptagmapid" ColumnName="udlooptagmapid" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="udloopmapid" ColumnName="udloopmapid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_paralistmap">
+      <EntityTypeMapping TypeName="Model.DIAE_paralistmap">
+        <MappingFragment StoreEntitySet="DIAE_paralistmap">
+          <ScalarProperty Name="interval" ColumnName="interval" />
+          <ScalarProperty Name="scantype" ColumnName="scantype" />
+          <ScalarProperty Name="target" ColumnName="target" />
+          <ScalarProperty Name="type" ColumnName="type" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="sn" ColumnName="sn" />
+          <ScalarProperty Name="index" ColumnName="index" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_paralist">
+      <EntityTypeMapping TypeName="Model.DIAE_paralist">
+        <MappingFragment StoreEntitySet="DIAE_paralist">
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="scid" ColumnName="scid" />
+          <ScalarProperty Name="sn" ColumnName="sn" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_alm">
+      <EntityTypeMapping TypeName="Model.DIAE_alm">
+        <MappingFragment StoreEntitySet="DIAE_alm">
+          <ScalarProperty Name="reserve2" ColumnName="reserve2" />
+          <ScalarProperty Name="reserve1" ColumnName="reserve1" />
+          <ScalarProperty Name="del" ColumnName="del" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="yc" ColumnName="yc" />
+          <ScalarProperty Name="yv" ColumnName="yv" />
+          <ScalarProperty Name="ye" ColumnName="ye" />
+          <ScalarProperty Name="mc" ColumnName="mc" />
+          <ScalarProperty Name="mv" ColumnName="mv" />
+          <ScalarProperty Name="me" ColumnName="me" />
+          <ScalarProperty Name="wc" ColumnName="wc" />
+          <ScalarProperty Name="wv" ColumnName="wv" />
+          <ScalarProperty Name="we" ColumnName="we" />
+          <ScalarProperty Name="dc" ColumnName="dc" />
+          <ScalarProperty Name="dv" ColumnName="dv" />
+          <ScalarProperty Name="de" ColumnName="de" />
+          <ScalarProperty Name="fc" ColumnName="fc" />
+          <ScalarProperty Name="fv" ColumnName="fv" />
+          <ScalarProperty Name="fe" ColumnName="fe" />
+          <ScalarProperty Name="oc" ColumnName="oc" />
+          <ScalarProperty Name="ov" ColumnName="ov" />
+          <ScalarProperty Name="oe" ColumnName="oe" />
+          <ScalarProperty Name="pc" ColumnName="pc" />
+          <ScalarProperty Name="pv" ColumnName="pv" />
+          <ScalarProperty Name="pe" ColumnName="pe" />
+          <ScalarProperty Name="eemd" ColumnName="eemd" />
+          <ScalarProperty Name="ee" ColumnName="ee" />
+          <ScalarProperty Name="lpc" ColumnName="lpc" />
+          <ScalarProperty Name="lpv" ColumnName="lpv" />
+          <ScalarProperty Name="lpe" ColumnName="lpe" />
+          <ScalarProperty Name="hpc" ColumnName="hpc" />
+          <ScalarProperty Name="hpv" ColumnName="hpv" />
+          <ScalarProperty Name="hpe" ColumnName="hpe" />
+          <ScalarProperty Name="pi" ColumnName="pi" />
+          <ScalarProperty Name="llc" ColumnName="llc" />
+          <ScalarProperty Name="llv" ColumnName="llv" />
+          <ScalarProperty Name="lle" ColumnName="lle" />
+          <ScalarProperty Name="lc" ColumnName="lc" />
+          <ScalarProperty Name="lv" ColumnName="lv" />
+          <ScalarProperty Name="le" ColumnName="le" />
+          <ScalarProperty Name="hc" ColumnName="hc" />
+          <ScalarProperty Name="hv" ColumnName="hv" />
+          <ScalarProperty Name="he" ColumnName="he" />
+          <ScalarProperty Name="hhc" ColumnName="hhc" />
+          <ScalarProperty Name="hhv" ColumnName="hhv" />
+          <ScalarProperty Name="hhe" ColumnName="hhe" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="aid" ColumnName="aid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_rlt">
+      <EntityTypeMapping TypeName="Model.DIAE_rlt">
+        <MappingFragment StoreEntitySet="DIAE_rlt">
+          <ScalarProperty Name="result" ColumnName="result" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_bi">
+      <EntityTypeMapping TypeName="Model.DIAE_bi">
+        <MappingFragment StoreEntitySet="DIAE_bi">
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+          <ScalarProperty Name="bi_type" ColumnName="bi_type" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="value" ColumnName="value" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="bii_id" ColumnName="bii_id" />
+          <ScalarProperty Name="bi_id" ColumnName="bi_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_bii">
+      <EntityTypeMapping TypeName="Model.DIAE_bii">
+        <MappingFragment StoreEntitySet="DIAE_bii">
+          <ScalarProperty Name="v_append" ColumnName="v_append" />
+          <ScalarProperty Name="unit" ColumnName="unit" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="bii_type" ColumnName="bii_type" />
+          <ScalarProperty Name="bii_id" ColumnName="bii_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_biimap">
+      <EntityTypeMapping TypeName="Model.DIAE_biimap">
+        <MappingFragment StoreEntitySet="DIAE_biimap">
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="bii_id" ColumnName="bii_id" />
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+          <ScalarProperty Name="biimap_id" ColumnName="biimap_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_script_msg">
+      <EntityTypeMapping TypeName="Model.DIAE_script_msg">
+        <MappingFragment StoreEntitySet="DIAE_script_msg">
+          <ScalarProperty Name="status" ColumnName="status" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="msg" ColumnName="msg" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_eccyearmonthlistmap">
+      <EntityTypeMapping TypeName="Model.DIAE_eccyearmonthlistmap">
+        <MappingFragment StoreEntitySet="DIAE_eccyearmonthlistmap">
+          <ScalarProperty Name="eccdate" ColumnName="eccdate" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="val" ColumnName="val" />
+          <ScalarProperty Name="month" ColumnName="month" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="year" ColumnName="year" />
+          <ScalarProperty Name="ecceid" ColumnName="ecceid" />
+          <ScalarProperty Name="ecchid" ColumnName="ecchid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_eccoefficient">
+      <EntityTypeMapping TypeName="Model.DIAE_eccoefficient">
+        <MappingFragment StoreEntitySet="DIAE_eccoefficient">
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="ecc_reference" ColumnName="ecc_reference" />
+          <ScalarProperty Name="unit" ColumnName="unit" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="eccid" ColumnName="eccid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_un_lang">
+      <EntityTypeMapping TypeName="Model.DIAE_un_lang">
+        <MappingFragment StoreEntitySet="DIAE_un_lang">
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="lang" ColumnName="lang" />
+          <ScalarProperty Name="unid" ColumnName="unid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_un">
+      <EntityTypeMapping TypeName="Model.DIAE_un">
+        <MappingFragment StoreEntitySet="DIAE_un">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="en" ColumnName="en" />
+          <ScalarProperty Name="unm" ColumnName="unm" />
+          <ScalarProperty Name="unid" ColumnName="unid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_pgplay">
+      <EntityTypeMapping TypeName="Model.DIAE_pgplay">
+        <MappingFragment StoreEntitySet="DIAE_pgplay">
+          <ScalarProperty Name="upgid" ColumnName="upgid" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="itv" ColumnName="itv" />
+          <ScalarProperty Name="idx" ColumnName="idx" />
+          <ScalarProperty Name="uid" ColumnName="uid" />
+          <ScalarProperty Name="pgid" ColumnName="pgid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_tcv">
+      <EntityTypeMapping TypeName="Model.DIAE_tcv">
+        <MappingFragment StoreEntitySet="DIAE_tcv">
+          <ScalarProperty Name="reserve2" ColumnName="reserve2" />
+          <ScalarProperty Name="reserve1" ColumnName="reserve1" />
+          <ScalarProperty Name="del" ColumnName="del" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="img" ColumnName="img" />
+          <ScalarProperty Name="msg" ColumnName="msg" />
+          <ScalarProperty Name="val" ColumnName="val" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="eid" ColumnName="eid" />
+          <ScalarProperty Name="sn" ColumnName="sn" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_hierarchy">
+      <EntityTypeMapping TypeName="Model.DIAE_hierarchy">
+        <MappingFragment StoreEntitySet="DIAE_hierarchy">
+          <ScalarProperty Name="id_cld" ColumnName="id_cld" />
+          <ScalarProperty Name="hier_order" ColumnName="hier_order" />
+          <ScalarProperty Name="descr" ColumnName="descr" />
+          <ScalarProperty Name="dmdctrl_en" ColumnName="dmdctrl_en" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="contract" ColumnName="contract" />
+          <ScalarProperty Name="cr_id" ColumnName="cr_id" />
+          <ScalarProperty Name="fp_id" ColumnName="fp_id" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="parent" ColumnName="parent" />
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ecchiermap">
+      <EntityTypeMapping TypeName="Model.DIAE_ecchiermap">
+        <MappingFragment StoreEntitySet="DIAE_ecchiermap">
+          <ScalarProperty Name="ecckid" ColumnName="ecckid" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="eccid" ColumnName="eccid" />
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+          <ScalarProperty Name="ecchierid" ColumnName="ecchierid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_demand_mapping">
+      <EntityTypeMapping TypeName="Model.DIAE_demand_mapping">
+        <MappingFragment StoreEntitySet="DIAE_demand_mapping">
+          <ScalarProperty Name="del" ColumnName="del" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="control_enable" ColumnName="control_enable" />
+          <ScalarProperty Name="interval" ColumnName="interval" />
+          <ScalarProperty Name="action_value" ColumnName="action_value" />
+          <ScalarProperty Name="action_type" ColumnName="action_type" />
+          <ScalarProperty Name="load_type" ColumnName="load_type" />
+          <ScalarProperty Name="alarm_value" ColumnName="alarm_value" />
+          <ScalarProperty Name="control_tag" ColumnName="control_tag" />
+          <ScalarProperty Name="seq" ColumnName="seq" />
+          <ScalarProperty Name="demand_tag" ColumnName="demand_tag" />
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="dmid" ColumnName="dmid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_demand_setting">
+      <EntityTypeMapping TypeName="Model.DIAE_demand_setting">
+        <MappingFragment StoreEntitySet="DIAE_demand_setting">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="ds_value" ColumnName="ds_value" />
+          <ScalarProperty Name="ds_type" ColumnName="ds_type" />
+          <ScalarProperty Name="hier_id" ColumnName="hier_id" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="dsid" ColumnName="dsid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ft">
+      <EntityTypeMapping TypeName="Model.DIAE_ft">
+        <MappingFragment StoreEntitySet="DIAE_ft">
+          <ScalarProperty Name="reserve2" ColumnName="reserve2" />
+          <ScalarProperty Name="reserve1" ColumnName="reserve1" />
+          <ScalarProperty Name="del" ColumnName="del" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="pgid" ColumnName="pgid" />
+          <ScalarProperty Name="fnm" ColumnName="fnm" />
+          <ScalarProperty Name="ftl" ColumnName="ftl" />
+          <ScalarProperty Name="unm" ColumnName="unm" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="ftid" ColumnName="ftid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_tag_group">
+      <EntityTypeMapping TypeName="Model.DIAE_tag_group">
+        <MappingFragment StoreEntitySet="DIAE_tag_group">
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="tgid" ColumnName="tgid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_tag_group_map">
+      <EntityTypeMapping TypeName="Model.DIAE_tag_group_map">
+        <MappingFragment StoreEntitySet="DIAE_tag_group_map">
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="tgid" ColumnName="tgid" />
+          <ScalarProperty Name="id" ColumnName="id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ud_src_btn_group">
+      <EntityTypeMapping TypeName="Model.DIAE_ud_src_btn_group">
+        <MappingFragment StoreEntitySet="DIAE_ud_src_btn_group">
+          <ScalarProperty Name="active_tgid" ColumnName="active_tgid" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="bgid" ColumnName="bgid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ud_src_btn_group_map">
+      <EntityTypeMapping TypeName="Model.DIAE_ud_src_btn_group_map">
+        <MappingFragment StoreEntitySet="DIAE_ud_src_btn_group_map">
+          <ScalarProperty Name="tgid" ColumnName="tgid" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="btn_hid" ColumnName="btn_hid" />
+          <ScalarProperty Name="bgid" ColumnName="bgid" />
+          <ScalarProperty Name="id" ColumnName="id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_eq">
+      <EntityTypeMapping TypeName="Model.DIAE_eq">
+        <MappingFragment StoreEntitySet="DIAE_eq">
+          <ScalarProperty Name="deviceId" ColumnName="deviceId" />
+          <ScalarProperty Name="search" ColumnName="search" />
+          <ScalarProperty Name="reserve2" ColumnName="reserve2" />
+          <ScalarProperty Name="reserve1" ColumnName="reserve1" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="del" ColumnName="del" />
+          <ScalarProperty Name="img" ColumnName="img" />
+          <ScalarProperty Name="dc" ColumnName="dc" />
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="tl" ColumnName="tl" />
+          <ScalarProperty Name="pgid" ColumnName="pgid" />
+          <ScalarProperty Name="ty" ColumnName="ty" />
+          <ScalarProperty Name="tx" ColumnName="tx" />
+          <ScalarProperty Name="cl" ColumnName="cl" />
+          <ScalarProperty Name="ct" ColumnName="ct" />
+          <ScalarProperty Name="hid" ColumnName="hid" />
+          <ScalarProperty Name="cid" ColumnName="cid" />
+          <ScalarProperty Name="rt" ColumnName="rt" />
+          <ScalarProperty Name="md" ColumnName="md" />
+          <ScalarProperty Name="fc" ColumnName="fc" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="tpt" ColumnName="tpt" />
+          <ScalarProperty Name="pt" ColumnName="pt" />
+          <ScalarProperty Name="eqnm" ColumnName="eqnm" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="eid" ColumnName="eid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_sts">
+      <EntityTypeMapping TypeName="Model.DIAE_sts">
+        <MappingFragment StoreEntitySet="DIAE_sts">
+          <ScalarProperty Name="udtagloop" ColumnName="udtagloop" />
+          <ScalarProperty Name="udloop" ColumnName="udloop" />
+          <ScalarProperty Name="reserve2" ColumnName="reserve2" />
+          <ScalarProperty Name="reserve1" ColumnName="reserve1" />
+          <ScalarProperty Name="del" ColumnName="del" />
+          <ScalarProperty Name="supd" ColumnName="supd" />
+          <ScalarProperty Name="tin" ColumnName="tin" />
+          <ScalarProperty Name="ud" ColumnName="ud" />
+          <ScalarProperty Name="tcv" ColumnName="tcv" />
+          <ScalarProperty Name="us" ColumnName="us" />
+          <ScalarProperty Name="gp" ColumnName="gp" />
+          <ScalarProperty Name="hasp" ColumnName="hasp" />
+          <ScalarProperty Name="tl" ColumnName="tl" />
+          <ScalarProperty Name="pg" ColumnName="pg" />
+          <ScalarProperty Name="hd" ColumnName="hd" />
+          <ScalarProperty Name="ft" ColumnName="ft" />
+          <ScalarProperty Name="itnl" ColumnName="itnl" />
+          <ScalarProperty Name="pmt" ColumnName="pmt" />
+          <ScalarProperty Name="fb" ColumnName="fb" />
+          <ScalarProperty Name="tag" ColumnName="tag" />
+          <ScalarProperty Name="eq" ColumnName="eq" />
+          <ScalarProperty Name="ch" ColumnName="ch" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_privfunc">
+      <EntityTypeMapping TypeName="Model.DIAE_privfunc">
+        <MappingFragment StoreEntitySet="DIAE_privfunc">
+          <ScalarProperty Name="en" ColumnName="en" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="func_page" ColumnName="func_page" />
+          <ScalarProperty Name="levels" ColumnName="levels" />
+          <ScalarProperty Name="func_icon" ColumnName="func_icon" />
+          <ScalarProperty Name="func_sort" ColumnName="func_sort" />
+          <ScalarProperty Name="parent" ColumnName="parent" />
+          <ScalarProperty Name="func_id" ColumnName="func_id" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_data_d">
+      <EntityTypeMapping TypeName="Model.DIAE_data_d">
+        <MappingFragment StoreEntitySet="DIAE_data_d">
+          <ScalarProperty Name="result" ColumnName="result" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_data_h">
+      <EntityTypeMapping TypeName="Model.DIAE_data_h">
+        <MappingFragment StoreEntitySet="DIAE_data_h">
+          <ScalarProperty Name="result" ColumnName="result" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_data_m">
+      <EntityTypeMapping TypeName="Model.DIAE_data_m">
+        <MappingFragment StoreEntitySet="DIAE_data_m">
+          <ScalarProperty Name="result" ColumnName="result" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_data_y">
+      <EntityTypeMapping TypeName="Model.DIAE_data_y">
+        <MappingFragment StoreEntitySet="DIAE_data_y">
+          <ScalarProperty Name="result" ColumnName="result" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ast">
+      <EntityTypeMapping TypeName="Model.DIAE_ast">
+        <MappingFragment StoreEntitySet="DIAE_ast">
+          <ScalarProperty Name="cfm_user" ColumnName="cfm_user" />
+          <ScalarProperty Name="rtn" ColumnName="rtn" />
+          <ScalarProperty Name="ack" ColumnName="ack" />
+          <ScalarProperty Name="cfm" ColumnName="cfm" />
+          <ScalarProperty Name="vl" ColumnName="vl" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="ahid" ColumnName="ahid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_hd">
+      <EntityTypeMapping TypeName="Model.DIAE_hd">
+        <MappingFragment StoreEntitySet="DIAE_hd">
+          <ScalarProperty Name="id_cld" ColumnName="id_cld" />
+          <ScalarProperty Name="cty" ColumnName="cty" />
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_hd_cld">
+      <EntityTypeMapping TypeName="Model.DIAE_hd_cld">
+        <MappingFragment StoreEntitySet="DIAE_hd_cld">
+          <ScalarProperty Name="uuser" ColumnName="uuser" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="def" ColumnName="def" />
+          <ScalarProperty Name="type" ColumnName="type" />
+          <ScalarProperty Name="descri" ColumnName="descri" />
+          <ScalarProperty Name="name" ColumnName="name" />
+          <ScalarProperty Name="id" ColumnName="id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ebmap">
+      <EntityTypeMapping TypeName="Model.DIAE_ebmap">
+        <MappingFragment StoreEntitySet="DIAE_ebmap">
+          <ScalarProperty Name="ebmapid" ColumnName="ebmapid" />
+          <ScalarProperty Name="ebstyid" ColumnName="ebstyid" />
+          <ScalarProperty Name="ebtyid" ColumnName="ebtyid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ebsty">
+      <EntityTypeMapping TypeName="Model.DIAE_ebsty">
+        <MappingFragment StoreEntitySet="DIAE_ebsty">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="ebstyid" ColumnName="ebstyid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ebty">
+      <EntityTypeMapping TypeName="Model.DIAE_ebty">
+        <MappingFragment StoreEntitySet="DIAE_ebty">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="ebtyid" ColumnName="ebtyid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_udgroup">
+      <EntityTypeMapping TypeName="Model.DIAE_udgroup">
+        <MappingFragment StoreEntitySet="DIAE_udgroup">
+          <ScalarProperty Name="groupname" ColumnName="groupname" />
+          <ScalarProperty Name="groupid" ColumnName="groupid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_udgroupdetail">
+      <EntityTypeMapping TypeName="Model.DIAE_udgroupdetail">
+        <MappingFragment StoreEntitySet="DIAE_udgroupdetail">
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="maphtml" ColumnName="maphtml" />
+          <ScalarProperty Name="html" ColumnName="html" />
+          <ScalarProperty Name="udtp" ColumnName="udtp" />
+          <ScalarProperty Name="hl" ColumnName="hl" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="groupid" ColumnName="groupid" />
+          <ScalarProperty Name="id" ColumnName="id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_udgroupmap">
+      <EntityTypeMapping TypeName="Model.DIAE_udgroupmap">
+        <MappingFragment StoreEntitySet="DIAE_udgroupmap">
+          <ScalarProperty Name="mapid" ColumnName="mapid" />
+          <ScalarProperty Name="groupid" ColumnName="groupid" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="hid" ColumnName="hid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ud">
+      <EntityTypeMapping TypeName="Model.DIAE_ud">
+        <MappingFragment StoreEntitySet="DIAE_ud">
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="maphtml" ColumnName="maphtml" />
+          <ScalarProperty Name="kl" ColumnName="kl" />
+          <ScalarProperty Name="html" ColumnName="html" />
+          <ScalarProperty Name="fc" ColumnName="fc" />
+          <ScalarProperty Name="ft" ColumnName="ft" />
+          <ScalarProperty Name="iz" ColumnName="iz" />
+          <ScalarProperty Name="ih" ColumnName="ih" />
+          <ScalarProperty Name="iw" ColumnName="iw" />
+          <ScalarProperty Name="hl" ColumnName="hl" />
+          <ScalarProperty Name="pgid" ColumnName="pgid" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="cl" ColumnName="cl" />
+          <ScalarProperty Name="ct" ColumnName="ct" />
+          <ScalarProperty Name="hid" ColumnName="hid" />
+          <ScalarProperty Name="fre" ColumnName="fre" />
+          <ScalarProperty Name="udtp" ColumnName="udtp" />
+          <ScalarProperty Name="tid" ColumnName="tid" />
+          <ScalarProperty Name="udnm" ColumnName="udnm" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="DIAE_ch">
+      <EntityTypeMapping TypeName="Model.DIAE_ch">
+        <MappingFragment StoreEntitySet="DIAE_ch">
+          <ScalarProperty Name="reserve2" ColumnName="reserve2" />
+          <ScalarProperty Name="reserve1" ColumnName="reserve1" />
+          <ScalarProperty Name="ts" ColumnName="ts" />
+          <ScalarProperty Name="del" ColumnName="del" />
+          <ScalarProperty Name="cm" ColumnName="cm" />
+          <ScalarProperty Name="leng" ColumnName="leng" />
+          <ScalarProperty Name="pgid" ColumnName="pgid" />
+          <ScalarProperty Name="ty" ColumnName="ty" />
+          <ScalarProperty Name="tx" ColumnName="tx" />
+          <ScalarProperty Name="cl" ColumnName="cl" />
+          <ScalarProperty Name="ct" ColumnName="ct" />
+          <ScalarProperty Name="hr" ColumnName="hr" />
+          <ScalarProperty Name="hid" ColumnName="hid" />
+          <ScalarProperty Name="pt" ColumnName="pt" />
+          <ScalarProperty Name="tp" ColumnName="tp" />
+          <ScalarProperty Name="chnm" ColumnName="chnm" />
+          <ScalarProperty Name="kid" ColumnName="kid" />
+          <ScalarProperty Name="cid" ColumnName="cid" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

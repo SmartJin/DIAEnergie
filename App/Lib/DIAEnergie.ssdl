@@ -1,0 +1,1982 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="Model.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2008" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/02/edm/ssdl">
+  <EntityType Name="DIAE_agouttagmap">
+    <Key>
+      <PropertyRef Name="agouttid" />
+    </Key>
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="tkid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="control_enable" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="control_value" Type="float" Nullable="false" />
+    <Property Name="agid" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="agouttid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_agtagmap">
+    <Key>
+      <PropertyRef Name="agtid" />
+    </Key>
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="tkid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="agid" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="agtid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="almlv" Type="nvarchar" MaxLength="16" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_agusmap">
+    <Key>
+      <PropertyRef Name="aguid" />
+    </Key>
+    <Property Name="uid" Type="int" Nullable="false" />
+    <Property Name="agid" Type="int" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="aguid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ukid" Type="nvarchar" MaxLength="16" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_alarmgroup">
+    <Key>
+      <PropertyRef Name="agid" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="agid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="email" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="sms" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="app" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="whatsapp" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="delay" Type="smallint" Nullable="false" />
+    <Property Name="notificationEnable" Type="smallint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_alm">
+    <Key>
+      <PropertyRef Name="aid" />
+    </Key>
+    <Property Name="aid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="hhe" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="hhv" Type="real" />
+    <Property Name="hhc" Type="nvarchar" MaxLength="512" />
+    <Property Name="he" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="hv" Type="real" />
+    <Property Name="hc" Type="nvarchar" MaxLength="512" />
+    <Property Name="le" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="lv" Type="real" />
+    <Property Name="lc" Type="nvarchar" MaxLength="512" />
+    <Property Name="lle" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="llv" Type="real" />
+    <Property Name="llc" Type="nvarchar" MaxLength="512" />
+    <Property Name="pi" Type="real" />
+    <Property Name="hpe" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="hpv" Type="real" />
+    <Property Name="hpc" Type="nvarchar" MaxLength="512" />
+    <Property Name="lpe" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="lpv" Type="real" />
+    <Property Name="lpc" Type="nvarchar" MaxLength="512" />
+    <Property Name="ee" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="eemd" Type="nvarchar" MaxLength="512" />
+    <Property Name="pe" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="pv" Type="real" />
+    <Property Name="pc" Type="nvarchar" MaxLength="512" />
+    <Property Name="oe" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="ov" Type="real" />
+    <Property Name="oc" Type="nvarchar" MaxLength="512" />
+    <Property Name="fe" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="fv" Type="real" />
+    <Property Name="fc" Type="nvarchar" MaxLength="512" />
+    <Property Name="de" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="dv" Type="real" />
+    <Property Name="dc" Type="nvarchar" MaxLength="512" />
+    <Property Name="we" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="wv" Type="real" />
+    <Property Name="wc" Type="nvarchar" MaxLength="512" />
+    <Property Name="me" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="mv" Type="real" />
+    <Property Name="mc" Type="nvarchar" MaxLength="512" />
+    <Property Name="ye" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="yv" Type="real" />
+    <Property Name="yc" Type="nvarchar" MaxLength="512" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="del" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="reserve1" Type="nvarchar(max)" />
+    <Property Name="reserve2" Type="nvarchar(max)" />
+  </EntityType>
+  <EntityType Name="DIAE_ast">
+    <Key>
+      <PropertyRef Name="ahid" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="ahid" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="tp" Type="int" Nullable="false" />
+    <Property Name="vl" Type="float" Nullable="false" />
+    <Property Name="cfm" Type="datetime" />
+    <Property Name="ack" Type="datetime" Nullable="false" />
+    <Property Name="rtn" Type="datetime" />
+    <Property Name="cfm_user" Type="int" />
+  </EntityType>
+  <EntityType Name="DIAE_bi">
+    <Key>
+      <PropertyRef Name="bi_id" />
+      <PropertyRef Name="kid" />
+      <PropertyRef Name="hier_id" />
+    </Key>
+    <Property Name="bi_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="bii_id" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="value" Type="float" />
+    <Property Name="ts" Type="datetime" />
+    <Property Name="bi_type" Type="int" Nullable="false" />
+    <Property Name="hier_id" Type="smallint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_bii">
+    <Key>
+      <PropertyRef Name="bii_id" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="bii_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="bii_type" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="64" Nullable="false" />
+    <Property Name="unit" Type="nvarchar" MaxLength="16" />
+    <Property Name="v_append" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_biimap">
+    <Key>
+      <PropertyRef Name="biimap_id" />
+    </Key>
+    <Property Name="biimap_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="hier_id" Type="smallint" Nullable="false" />
+    <Property Name="bii_id" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_ch">
+    <Key>
+      <PropertyRef Name="cid" />
+    </Key>
+    <Property Name="cid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="chnm" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="tp" Type="nvarchar" MaxLength="32" Nullable="false" />
+    <Property Name="pt" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="hid" Type="nvarchar" MaxLength="64" />
+    <Property Name="hr" Type="int" />
+    <Property Name="ct" Type="int" />
+    <Property Name="cl" Type="int" />
+    <Property Name="tx" Type="int" />
+    <Property Name="ty" Type="int" />
+    <Property Name="pgid" Type="int" />
+    <Property Name="leng" Type="int" />
+    <Property Name="cm" Type="nvarchar" MaxLength="512" />
+    <Property Name="del" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="reserve1" Type="nvarchar(max)" />
+    <Property Name="reserve2" Type="nvarchar(max)" />
+  </EntityType>
+  <EntityType Name="DIAE_cty_lang">
+    <Key>
+      <PropertyRef Name="code" />
+      <PropertyRef Name="lang" />
+    </Key>
+    <Property Name="code" Type="nvarchar" MaxLength="2" Nullable="false" />
+    <Property Name="lang" Type="nvarchar" MaxLength="32" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="256" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_data_d">
+    <Key>
+      <PropertyRef Name="ts" />
+      <PropertyRef Name="tid" />
+    </Key>
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="result" Type="float" />
+  </EntityType>
+  <EntityType Name="DIAE_data_h">
+    <Key>
+      <PropertyRef Name="ts" />
+      <PropertyRef Name="tid" />
+    </Key>
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="result" Type="float" />
+  </EntityType>
+  <EntityType Name="DIAE_data_m">
+    <Key>
+      <PropertyRef Name="ts" />
+      <PropertyRef Name="tid" />
+    </Key>
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="result" Type="float" />
+  </EntityType>
+  <EntityType Name="DIAE_data_y">
+    <Key>
+      <PropertyRef Name="ts" />
+      <PropertyRef Name="tid" />
+    </Key>
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="result" Type="float" />
+  </EntityType>
+  <EntityType Name="DIAE_demand_mapping">
+    <Key>
+      <PropertyRef Name="dmid" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="dmid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="hier_id" Type="smallint" Nullable="false" />
+    <Property Name="demand_tag" Type="int" Nullable="false" />
+    <Property Name="seq" Type="smallint" Nullable="false" />
+    <Property Name="control_tag" Type="int" Nullable="false" />
+    <Property Name="alarm_value" Type="float" Nullable="false" />
+    <Property Name="load_type" Type="smallint" Nullable="false" />
+    <Property Name="action_type" Type="nvarchar" MaxLength="32" Nullable="false" />
+    <Property Name="action_value" Type="float" Nullable="false" />
+    <Property Name="interval" Type="int" Nullable="false" />
+    <Property Name="control_enable" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="del" Type="varchar" MaxLength="1" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_demand_setting">
+    <Key>
+      <PropertyRef Name="dsid" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="dsid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="hier_id" Type="smallint" Nullable="false" />
+    <Property Name="ds_type" Type="smallint" Nullable="false" />
+    <Property Name="ds_value" Type="float" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_ebmap">
+    <Key>
+      <PropertyRef Name="ebtyid" />
+      <PropertyRef Name="ebstyid" />
+    </Key>
+    <Property Name="ebtyid" Type="int" Nullable="false" />
+    <Property Name="ebstyid" Type="int" Nullable="false" />
+    <Property Name="ebmapid" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_ebsty">
+    <Key>
+      <PropertyRef Name="ebstyid" />
+    </Key>
+    <Property Name="ebstyid" Type="int" Nullable="false" />
+    <Property Name="ts" Type="datetime" />
+  </EntityType>
+  <EntityType Name="DIAE_ebsty_lang">
+    <Key>
+      <PropertyRef Name="ebstylang_id" />
+    </Key>
+    <Property Name="ebstylang_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ebsty_id" Type="int" Nullable="false" />
+    <Property Name="lang_id" Type="nvarchar" MaxLength="64" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="64" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_ebty">
+    <Key>
+      <PropertyRef Name="ebtyid" />
+    </Key>
+    <Property Name="ebtyid" Type="int" Nullable="false" />
+    <Property Name="ts" Type="datetime" />
+  </EntityType>
+  <EntityType Name="DIAE_ebty_lang">
+    <Key>
+      <PropertyRef Name="ebtylang_id" />
+    </Key>
+    <Property Name="ebtylang_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ebty_id" Type="int" Nullable="false" />
+    <Property Name="lang_id" Type="nvarchar" MaxLength="64" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="64" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_ecchiermap">
+    <Key>
+      <PropertyRef Name="ecchierid" />
+    </Key>
+    <Property Name="ecchierid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="hier_id" Type="smallint" Nullable="false" />
+    <Property Name="eccid" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ecckid" Type="nvarchar" MaxLength="16" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_eccoefficient">
+    <Key>
+      <PropertyRef Name="eccid" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="eccid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="unit" Type="nvarchar" MaxLength="32" />
+    <Property Name="ecc_reference" Type="nvarchar" MaxLength="128" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_eccyearmonthlistmap">
+    <Key>
+      <PropertyRef Name="ecchid" />
+    </Key>
+    <Property Name="ecchid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ecceid" Type="int" Nullable="false" />
+    <Property Name="year" Type="int" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="month" Type="smallint" Nullable="false" />
+    <Property Name="val" Type="float" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="eccdate" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_energytype">
+    <Key>
+      <PropertyRef Name="egy_id" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="egy_id" Type="smallint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="parent" Type="smallint" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="tp" Type="tinyint" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="descr" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="egy_order" Type="int" />
+  </EntityType>
+  <EntityType Name="DIAE_eq">
+    <Key>
+      <PropertyRef Name="eid" />
+    </Key>
+    <Property Name="eid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="eqnm" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="pt" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="tpt" Type="nvarchar" MaxLength="128" />
+    <Property Name="tp" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="fc" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="md" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="rt" Type="nvarchar" MaxLength="128" />
+    <Property Name="cid" Type="int" />
+    <Property Name="hid" Type="nvarchar" MaxLength="64" />
+    <Property Name="ct" Type="int" />
+    <Property Name="cl" Type="int" />
+    <Property Name="tx" Type="int" />
+    <Property Name="ty" Type="int" />
+    <Property Name="pgid" Type="int" />
+    <Property Name="tl" Type="nvarchar" MaxLength="1024" />
+    <Property Name="cm" Type="nvarchar" MaxLength="512" />
+    <Property Name="dc" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="img" Type="image" />
+    <Property Name="del" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="reserve1" Type="nvarchar(max)" />
+    <Property Name="reserve2" Type="nvarchar(max)" />
+    <Property Name="search" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="deviceId" Type="int" />
+  </EntityType>
+  <EntityType Name="DIAE_ft">
+    <Key>
+      <PropertyRef Name="ftid" />
+    </Key>
+    <Property Name="ftid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="unm" Type="nvarchar" MaxLength="128" />
+    <Property Name="ftl" Type="nvarchar(max)" />
+    <Property Name="fnm" Type="nvarchar" MaxLength="512" />
+    <Property Name="pgid" Type="varchar" MaxLength="64" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="del" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="reserve1" Type="nvarchar(max)" />
+    <Property Name="reserve2" Type="nvarchar(max)" />
+  </EntityType>
+  <EntityType Name="DIAE_hd">
+    <Key>
+      <PropertyRef Name="ts" />
+      <PropertyRef Name="id_cld" />
+    </Key>
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="cm" Type="nvarchar" MaxLength="512" />
+    <Property Name="cty" Type="nvarchar" MaxLength="128" />
+    <Property Name="id_cld" Type="smallint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_hd_cld">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="smallint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="descri" Type="nvarchar" MaxLength="128" />
+    <Property Name="type" Type="char" MaxLength="1" Nullable="false" />
+    <Property Name="def" Type="varchar" MaxLength="1" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="uuser" Type="nvarchar" MaxLength="128" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_hierarchy">
+    <Key>
+      <PropertyRef Name="hier_id" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="hier_id" Type="smallint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="parent" Type="smallint" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="fp_id" Type="smallint" Nullable="false" />
+    <Property Name="cr_id" Type="smallint" Nullable="false" />
+    <Property Name="contract" Type="float" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="descr" Type="nvarchar" MaxLength="128" />
+    <Property Name="hier_order" Type="int" />
+    <Property Name="dmdctrl_en" Type="nvarchar" MaxLength="1" Nullable="false" />
+    <Property Name="id_cld" Type="smallint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_loopmap">
+    <Key>
+      <PropertyRef Name="loop_id" />
+    </Key>
+    <Property Name="loop_id" Type="smallint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="is_loop" Type="bit" Nullable="false" />
+    <Property Name="egy_id" Type="smallint" Nullable="false" />
+    <Property Name="hier_id" Type="smallint" Nullable="false" />
+    <Property Name="eid" Type="int" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_paralist">
+    <Key>
+      <PropertyRef Name="sn" />
+    </Key>
+    <Property Name="sn" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="scid" Type="int" Nullable="false" />
+    <Property Name="name" Type="varchar" MaxLength="32" />
+    <Property Name="cm" Type="nvarchar" MaxLength="128" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_paralistmap">
+    <Key>
+      <PropertyRef Name="index" />
+    </Key>
+    <Property Name="index" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="sn" Type="int" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="type" Type="smallint" Nullable="false" />
+    <Property Name="target" Type="int" Nullable="false" />
+    <Property Name="scantype" Type="smallint" Nullable="false" />
+    <Property Name="interval" Type="smallint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_pg">
+    <Key>
+      <PropertyRef Name="pgid" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="pgid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="pgnm" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="img" Type="image" />
+    <Property Name="pw" Type="int" Nullable="false" />
+    <Property Name="ph" Type="int" Nullable="false" />
+    <Property Name="tp" Type="varchar" MaxLength="50" />
+    <Property Name="cm" Type="nvarchar" MaxLength="512" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="del" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="hier_id" Type="smallint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_pgplay">
+    <Key>
+      <PropertyRef Name="upgid" />
+    </Key>
+    <Property Name="pgid" Type="int" Nullable="false" />
+    <Property Name="uid" Type="int" Nullable="false" />
+    <Property Name="idx" Type="int" Nullable="false" />
+    <Property Name="itv" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="upgid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_privfunc">
+    <Key>
+      <PropertyRef Name="kid" />
+      <PropertyRef Name="func_id" />
+    </Key>
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="func_id" Type="smallint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="parent" Type="smallint" Nullable="false" />
+    <Property Name="func_sort" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="func_icon" Type="nvarchar" MaxLength="64" />
+    <Property Name="levels" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="func_page" Type="varchar" MaxLength="50" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="en" Type="tinyint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_privfunc_lang">
+    <Key>
+      <PropertyRef Name="func_lang_id" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="func_lang_id" Type="smallint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="func_id" Type="smallint" Nullable="false" />
+    <Property Name="lang_id" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="64" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_privfuncmap">
+    <Key>
+      <PropertyRef Name="funcmap_id" />
+    </Key>
+    <Property Name="funcmap_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="grp_id" Type="smallint" Nullable="false" />
+    <Property Name="func_id" Type="smallint" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="lev_id" Type="smallint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_privgrp">
+    <Key>
+      <PropertyRef Name="grp_id" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="grp_id" Type="smallint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="32" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="cm" Type="nvarchar" MaxLength="128" />
+    <Property Name="menu" Type="varchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="DIAE_privgrphiermap">
+    <Key>
+      <PropertyRef Name="grp_hier_id" />
+    </Key>
+    <Property Name="grp_hier_id" Type="smallint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="grp_id" Type="smallint" Nullable="false" />
+    <Property Name="hier_id" Type="smallint" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_privusergrp">
+    <Key>
+      <PropertyRef Name="usergrp_id" />
+    </Key>
+    <Property Name="usergrp_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="uid" Type="int" Nullable="false" />
+    <Property Name="grp_id" Type="smallint" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_rlt">
+    <Key>
+      <PropertyRef Name="tid" />
+    </Key>
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="result" Type="float" />
+  </EntityType>
+  <EntityType Name="DIAE_script">
+    <Key>
+      <PropertyRef Name="scid" />
+    </Key>
+    <Property Name="scid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="name" Type="varchar" MaxLength="64" Nullable="false" />
+    <Property Name="script" Type="nvarchar(max)" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="cm" Type="nvarchar" MaxLength="128" />
+  </EntityType>
+  <EntityType Name="DIAE_script_msg">
+    <Key>
+      <PropertyRef Name="tid" />
+    </Key>
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="msg" Type="varchar" MaxLength="512" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="status" Type="tinyint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_slog">
+    <Key>
+      <PropertyRef Name="sid" />
+    </Key>
+    <Property Name="sid" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="msg" Type="nvarchar" MaxLength="1024" Nullable="false" />
+    <Property Name="tp" Type="int" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_sts">
+    <Key>
+      <PropertyRef Name="hasp" />
+    </Key>
+    <Property Name="ch" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="eq" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="tag" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="fb" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="pmt" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="itnl" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="ft" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="hd" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="pg" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="tl" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="hasp" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="gp" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="us" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="tcv" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="ud" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="tin" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="supd" Type="nvarchar" MaxLength="256" />
+    <Property Name="del" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="reserve1" Type="nvarchar(max)" />
+    <Property Name="reserve2" Type="nvarchar(max)" />
+    <Property Name="udloop" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="udtagloop" Type="varchar" MaxLength="1" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_tag">
+    <Key>
+      <PropertyRef Name="tid" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="tid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="tagnm" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="eid" Type="int" Nullable="false" />
+    <Property Name="reg" Type="nvarchar" MaxLength="64" Nullable="false" />
+    <Property Name="rd" Type="int" />
+    <Property Name="tp" Type="nvarchar" MaxLength="32" Nullable="false" />
+    <Property Name="su" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="it" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="sc" Type="int" Nullable="false" />
+    <Property Name="un" Type="nvarchar" MaxLength="32" Nullable="false" />
+    <Property Name="rw" Type="int" Nullable="false" />
+    <Property Name="re" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="ae" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="tbid" Type="int" Nullable="false" />
+    <Property Name="cm" Type="nvarchar" MaxLength="512" />
+    <Property Name="del" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="sts" Type="int" Nullable="false" />
+    <Property Name="iuid" Type="nvarchar" MaxLength="512" Nullable="false" />
+    <Property Name="search" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="hier_id" Type="smallint" />
+    <Property Name="recalculate" Type="tinyint" Nullable="false" />
+    <Property Name="reserve1" Type="nvarchar(max)" />
+    <Property Name="reserve2" Type="nvarchar(max)" />
+    <Property Name="scale" Type="float" Nullable="false" />
+    <Property Name="offset" Type="float" Nullable="false" />
+    <Property Name="untp" Type="tinyint" />
+  </EntityType>
+  <EntityType Name="DIAE_tag_group">
+    <Key>
+      <PropertyRef Name="tgid" />
+    </Key>
+    <Property Name="tgid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="64" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_tag_group_map">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="tgid" Type="int" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_tcv">
+    <Key>
+      <PropertyRef Name="sn" />
+    </Key>
+    <Property Name="sn" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="eid" Type="int" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="val" Type="nvarchar" MaxLength="512" />
+    <Property Name="msg" Type="nvarchar" MaxLength="1024" />
+    <Property Name="img" Type="image" />
+    <Property Name="tp" Type="int" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="del" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="reserve1" Type="nvarchar(max)" />
+    <Property Name="reserve2" Type="nvarchar(max)" />
+  </EntityType>
+  <EntityType Name="DIAE_tp_lang">
+    <Key>
+      <PropertyRef Name="tpid" />
+    </Key>
+    <Property Name="tpid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="64" Nullable="false" />
+    <Property Name="lang" Type="varchar" MaxLength="64" Nullable="false" />
+    <Property Name="tp" Type="int" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_ud">
+    <Key>
+      <PropertyRef Name="kid" />
+      <PropertyRef Name="hid" />
+    </Key>
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="udnm" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="tid" Type="nvarchar" MaxLength="1024" />
+    <Property Name="udtp" Type="nvarchar" MaxLength="2048" />
+    <Property Name="fre" Type="int" />
+    <Property Name="hid" Type="varchar" MaxLength="64" Nullable="false" />
+    <Property Name="ct" Type="int" />
+    <Property Name="cl" Type="int" />
+    <Property Name="tp" Type="nvarchar" MaxLength="32" Nullable="false" />
+    <Property Name="pgid" Type="int" Nullable="false" />
+    <Property Name="hl" Type="nvarchar" MaxLength="1024" />
+    <Property Name="iw" Type="int" />
+    <Property Name="ih" Type="int" />
+    <Property Name="iz" Type="int" />
+    <Property Name="ft" Type="int" />
+    <Property Name="fc" Type="int" />
+    <Property Name="html" Type="nvarchar(max)" />
+    <Property Name="kl" Type="nvarchar" MaxLength="3072" />
+    <Property Name="maphtml" Type="nvarchar" MaxLength="1024" />
+    <Property Name="cm" Type="nvarchar" MaxLength="512" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_ud_src_btn_group">
+    <Key>
+      <PropertyRef Name="bgid" />
+    </Key>
+    <Property Name="bgid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="64" Nullable="false" />
+    <Property Name="active_tgid" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_ud_src_btn_group_map">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="bgid" Type="int" Nullable="false" />
+    <Property Name="btn_hid" Type="varchar" MaxLength="64" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="tgid" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_udctrlprivmap">
+    <Key>
+      <PropertyRef Name="hid" />
+      <PropertyRef Name="kid" />
+      <PropertyRef Name="grp_id" />
+    </Key>
+    <Property Name="hid" Type="varchar" MaxLength="64" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="grp_id" Type="smallint" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="udgrpid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_udgroup">
+    <Key>
+      <PropertyRef Name="groupid" />
+    </Key>
+    <Property Name="groupid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="groupname" Type="nvarchar" MaxLength="100" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_udgroupdetail">
+    <Key>
+      <PropertyRef Name="id" />
+    </Key>
+    <Property Name="id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="groupid" Type="int" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="tid" Type="varchar" MaxLength="1024" />
+    <Property Name="hl" Type="varchar" MaxLength="1024" />
+    <Property Name="udtp" Type="varchar" MaxLength="2048" />
+    <Property Name="html" Type="nvarchar(max)" />
+    <Property Name="maphtml" Type="nvarchar(max)" />
+    <Property Name="cm" Type="nvarchar" MaxLength="512" />
+  </EntityType>
+  <EntityType Name="DIAE_udgroupmap">
+    <Key>
+      <PropertyRef Name="mapid" />
+    </Key>
+    <Property Name="hid" Type="varchar" MaxLength="64" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="groupid" Type="int" Nullable="false" />
+    <Property Name="mapid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_udloopmap">
+    <Key>
+      <PropertyRef Name="udloopmapid" />
+    </Key>
+    <Property Name="udloopmapid" Type="smallint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="hier_id" Type="smallint" Nullable="false" />
+    <Property Name="egy_id" Type="smallint" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_udlooptagmap">
+    <Key>
+      <PropertyRef Name="udlooptagmapid" />
+    </Key>
+    <Property Name="udloopmapid" Type="smallint" Nullable="false" />
+    <Property Name="tid" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="udlooptagmapid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="tp" Type="tinyint" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_un">
+    <Key>
+      <PropertyRef Name="unm" />
+    </Key>
+    <Property Name="unid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="unm" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="en" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="tp" Type="varchar" MaxLength="1" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_un_lang">
+    <Key>
+      <PropertyRef Name="unid" />
+      <PropertyRef Name="lang" />
+    </Key>
+    <Property Name="unid" Type="int" Nullable="false" />
+    <Property Name="lang" Type="varchar" MaxLength="64" Nullable="false" />
+    <Property Name="cm" Type="nvarchar" MaxLength="512" />
+  </EntityType>
+  <EntityType Name="DIAE_us">
+    <Key>
+      <PropertyRef Name="uid" />
+      <PropertyRef Name="kid" />
+    </Key>
+    <Property Name="uid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="unm" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="pw" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="cnm" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="mp" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="em" Type="varchar" MaxLength="64" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+    <Property Name="dept" Type="nvarchar" MaxLength="64" />
+    <Property Name="cm" Type="nvarchar" MaxLength="128" />
+    <Property Name="log_pg" Type="smallint" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_uspgmap">
+    <Key>
+      <PropertyRef Name="upgid" />
+    </Key>
+    <Property Name="upgid" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="uid" Type="int" Nullable="false" />
+    <Property Name="pgid" Type="int" Nullable="false" />
+    <Property Name="kid" Type="nvarchar" MaxLength="16" Nullable="false" />
+    <Property Name="ts" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="DIAE_wl_lang">
+    <Key>
+      <PropertyRef Name="cdlang_id" />
+    </Key>
+    <Property Name="wlid" Type="bigint" Nullable="false" />
+    <Property Name="lang" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="name" Type="nvarchar" MaxLength="256" Nullable="false" />
+    <Property Name="ts" Type="datetime" />
+    <Property Name="cdlang_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+  </EntityType>
+  <Association Name="FK_DIAE_agouttagmap_tid">
+    <End Role="DIAE_tag" Type="Self.DIAE_tag" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_agouttagmap" Type="Self.DIAE_agouttagmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_tag">
+        <PropertyRef Name="tid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_agouttagmap">
+        <PropertyRef Name="tid" />
+        <PropertyRef Name="tkid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_agtagmap_agid">
+    <End Role="DIAE_alarmgroup" Type="Self.DIAE_alarmgroup" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_agtagmap" Type="Self.DIAE_agtagmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_alarmgroup">
+        <PropertyRef Name="agid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_agtagmap">
+        <PropertyRef Name="agid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_agtagmap_tid">
+    <End Role="DIAE_tag" Type="Self.DIAE_tag" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_agtagmap" Type="Self.DIAE_agtagmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_tag">
+        <PropertyRef Name="tid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_agtagmap">
+        <PropertyRef Name="tid" />
+        <PropertyRef Name="tkid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_agtoutagmap_agid">
+    <End Role="DIAE_alarmgroup" Type="Self.DIAE_alarmgroup" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_agouttagmap" Type="Self.DIAE_agouttagmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_alarmgroup">
+        <PropertyRef Name="agid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_agouttagmap">
+        <PropertyRef Name="agid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_agusmap_agid">
+    <End Role="DIAE_alarmgroup" Type="Self.DIAE_alarmgroup" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_agusmap" Type="Self.DIAE_agusmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_alarmgroup">
+        <PropertyRef Name="agid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_agusmap">
+        <PropertyRef Name="agid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_agusmap_uid">
+    <End Role="DIAE_us" Type="Self.DIAE_us" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_agusmap" Type="Self.DIAE_agusmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_us">
+        <PropertyRef Name="uid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_agusmap">
+        <PropertyRef Name="uid" />
+        <PropertyRef Name="ukid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_bi_bii_id">
+    <End Role="DIAE_bii" Type="Self.DIAE_bii" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_bi" Type="Self.DIAE_bi" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_bii">
+        <PropertyRef Name="bii_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_bi">
+        <PropertyRef Name="bii_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_bi_hier_id">
+    <End Role="DIAE_hierarchy" Type="Self.DIAE_hierarchy" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_bi" Type="Self.DIAE_bi" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hierarchy">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_bi">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_biimap_bii_id">
+    <End Role="DIAE_bii" Type="Self.DIAE_bii" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_biimap" Type="Self.DIAE_biimap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_bii">
+        <PropertyRef Name="bii_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_biimap">
+        <PropertyRef Name="bii_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_biimap_hier_id">
+    <End Role="DIAE_hierarchy" Type="Self.DIAE_hierarchy" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_biimap" Type="Self.DIAE_biimap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hierarchy">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_biimap">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_demand_mapping_control_tag">
+    <End Role="DIAE_tag" Type="Self.DIAE_tag" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_demand_mapping" Type="Self.DIAE_demand_mapping" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_tag">
+        <PropertyRef Name="tid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_demand_mapping">
+        <PropertyRef Name="control_tag" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_demand_mapping_demand_tag">
+    <End Role="DIAE_tag" Type="Self.DIAE_tag" Multiplicity="1" />
+    <End Role="DIAE_demand_mapping" Type="Self.DIAE_demand_mapping" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_tag">
+        <PropertyRef Name="tid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_demand_mapping">
+        <PropertyRef Name="demand_tag" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_demand_mapping_hier_id">
+    <End Role="DIAE_hierarchy" Type="Self.DIAE_hierarchy" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_demand_mapping" Type="Self.DIAE_demand_mapping" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hierarchy">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_demand_mapping">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_demand_setting_DIAE_demand_setting">
+    <End Role="DIAE_demand_setting" Type="Self.DIAE_demand_setting" Multiplicity="1" />
+    <End Role="DIAE_demand_setting1" Type="Self.DIAE_demand_setting" Multiplicity="0..1" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_demand_setting">
+        <PropertyRef Name="dsid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_demand_setting1">
+        <PropertyRef Name="dsid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_demand_setting_DIAE_hierarchy">
+    <End Role="DIAE_hierarchy" Type="Self.DIAE_hierarchy" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_demand_setting" Type="Self.DIAE_demand_setting" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hierarchy">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_demand_setting">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_ebmap_ebstyid">
+    <End Role="DIAE_ebsty" Type="Self.DIAE_ebsty" Multiplicity="1" />
+    <End Role="DIAE_ebmap" Type="Self.DIAE_ebmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_ebsty">
+        <PropertyRef Name="ebstyid" />
+      </Principal>
+      <Dependent Role="DIAE_ebmap">
+        <PropertyRef Name="ebstyid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_ebmap_ebtyid">
+    <End Role="DIAE_ebty" Type="Self.DIAE_ebty" Multiplicity="1" />
+    <End Role="DIAE_ebmap" Type="Self.DIAE_ebmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_ebty">
+        <PropertyRef Name="ebtyid" />
+      </Principal>
+      <Dependent Role="DIAE_ebmap">
+        <PropertyRef Name="ebtyid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_ebsty_ebsty_id">
+    <End Role="DIAE_ebsty" Type="Self.DIAE_ebsty" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_ebsty_lang" Type="Self.DIAE_ebsty_lang" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_ebsty">
+        <PropertyRef Name="ebstyid" />
+      </Principal>
+      <Dependent Role="DIAE_ebsty_lang">
+        <PropertyRef Name="ebsty_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_ebty_ebty_id">
+    <End Role="DIAE_ebty" Type="Self.DIAE_ebty" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_ebty_lang" Type="Self.DIAE_ebty_lang" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_ebty">
+        <PropertyRef Name="ebtyid" />
+      </Principal>
+      <Dependent Role="DIAE_ebty_lang">
+        <PropertyRef Name="ebty_id" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_ecchiermap_eccid">
+    <End Role="DIAE_eccoefficient" Type="Self.DIAE_eccoefficient" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_ecchiermap" Type="Self.DIAE_ecchiermap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_eccoefficient">
+        <PropertyRef Name="eccid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_ecchiermap">
+        <PropertyRef Name="eccid" />
+        <PropertyRef Name="ecckid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_ecchiermap_hier_id">
+    <End Role="DIAE_hierarchy" Type="Self.DIAE_hierarchy" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_ecchiermap" Type="Self.DIAE_ecchiermap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hierarchy">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_ecchiermap">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <!--產生期間發現錯誤:
+警告 6035: 關聯性 'FK_DIAE_ft_unm' 在主要端上，有不屬於資料表索引鍵的資料行。已排除此關聯性。
+        <Association Name="FK_DIAE_ft_unm" />-->
+  <Association Name="FK_DIAE_hd_id_cld">
+    <End Role="DIAE_hd_cld" Type="Self.DIAE_hd_cld" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_hd" Type="Self.DIAE_hd" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hd_cld">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="DIAE_hd">
+        <PropertyRef Name="id_cld" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_hierarchy_id_cld">
+    <End Role="DIAE_hd_cld" Type="Self.DIAE_hd_cld" Multiplicity="1" />
+    <End Role="DIAE_hierarchy" Type="Self.DIAE_hierarchy" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hd_cld">
+        <PropertyRef Name="id" />
+      </Principal>
+      <Dependent Role="DIAE_hierarchy">
+        <PropertyRef Name="id_cld" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_loopmap_DIAE_energytype_1">
+    <End Role="DIAE_energytype" Type="Self.DIAE_energytype" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_loopmap" Type="Self.DIAE_loopmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_energytype">
+        <PropertyRef Name="egy_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_loopmap">
+        <PropertyRef Name="egy_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_loopmap_DIAE_hierarchy_1">
+    <End Role="DIAE_hierarchy" Type="Self.DIAE_hierarchy" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_loopmap" Type="Self.DIAE_loopmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hierarchy">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_loopmap">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_paralist_scid">
+    <End Role="DIAE_script" Type="Self.DIAE_script" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_paralist" Type="Self.DIAE_paralist" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_script">
+        <PropertyRef Name="scid" />
+      </Principal>
+      <Dependent Role="DIAE_paralist">
+        <PropertyRef Name="scid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_paralistmap_sn">
+    <End Role="DIAE_paralist" Type="Self.DIAE_paralist" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_paralistmap" Type="Self.DIAE_paralistmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_paralist">
+        <PropertyRef Name="sn" />
+      </Principal>
+      <Dependent Role="DIAE_paralistmap">
+        <PropertyRef Name="sn" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_pg_hier_id">
+    <End Role="DIAE_hierarchy" Type="Self.DIAE_hierarchy" Multiplicity="1" />
+    <End Role="DIAE_pg" Type="Self.DIAE_pg" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hierarchy">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_pg">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_pgplay_pgid">
+    <End Role="DIAE_pg" Type="Self.DIAE_pg" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_pgplay" Type="Self.DIAE_pgplay" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_pg">
+        <PropertyRef Name="pgid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_pgplay">
+        <PropertyRef Name="pgid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_pgplay_uid">
+    <End Role="DIAE_us" Type="Self.DIAE_us" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_pgplay" Type="Self.DIAE_pgplay" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_us">
+        <PropertyRef Name="uid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_pgplay">
+        <PropertyRef Name="uid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_privfunc_lang_func_id">
+    <End Role="DIAE_privfunc" Type="Self.DIAE_privfunc" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_privfunc_lang" Type="Self.DIAE_privfunc_lang" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_privfunc">
+        <PropertyRef Name="func_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_privfunc_lang">
+        <PropertyRef Name="func_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_privfuncmap_func_id">
+    <End Role="DIAE_privfunc" Type="Self.DIAE_privfunc" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_privfuncmap" Type="Self.DIAE_privfuncmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_privfunc">
+        <PropertyRef Name="func_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_privfuncmap">
+        <PropertyRef Name="func_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_privfuncmap_grp_id">
+    <End Role="DIAE_privgrp" Type="Self.DIAE_privgrp" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_privfuncmap" Type="Self.DIAE_privfuncmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_privgrp">
+        <PropertyRef Name="grp_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_privfuncmap">
+        <PropertyRef Name="grp_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_privgrphiermap_grp_id">
+    <End Role="DIAE_privgrp" Type="Self.DIAE_privgrp" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_privgrphiermap" Type="Self.DIAE_privgrphiermap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_privgrp">
+        <PropertyRef Name="grp_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_privgrphiermap">
+        <PropertyRef Name="grp_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_privgrphiermap_hier_id_1">
+    <End Role="DIAE_hierarchy" Type="Self.DIAE_hierarchy" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_privgrphiermap" Type="Self.DIAE_privgrphiermap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hierarchy">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_privgrphiermap">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_privusergrp_grp_id">
+    <End Role="DIAE_privgrp" Type="Self.DIAE_privgrp" Multiplicity="1" />
+    <End Role="DIAE_privusergrp" Type="Self.DIAE_privusergrp" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_privgrp">
+        <PropertyRef Name="grp_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_privusergrp">
+        <PropertyRef Name="grp_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_privusergrp_uid">
+    <End Role="DIAE_us" Type="Self.DIAE_us" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_privusergrp" Type="Self.DIAE_privusergrp" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_us">
+        <PropertyRef Name="uid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_privusergrp">
+        <PropertyRef Name="uid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_tag_group_map_DIAE_tag_group">
+    <End Role="DIAE_tag_group" Type="Self.DIAE_tag_group" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_tag_group_map" Type="Self.DIAE_tag_group_map" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_tag_group">
+        <PropertyRef Name="tgid" />
+      </Principal>
+      <Dependent Role="DIAE_tag_group_map">
+        <PropertyRef Name="tgid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_ud_pgid">
+    <End Role="DIAE_pg" Type="Self.DIAE_pg" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_ud" Type="Self.DIAE_ud" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_pg">
+        <PropertyRef Name="pgid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_ud">
+        <PropertyRef Name="pgid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_ud_src_btn_group_map_DIAE_tag_group">
+    <End Role="DIAE_tag_group" Type="Self.DIAE_tag_group" Multiplicity="1" />
+    <End Role="DIAE_ud_src_btn_group_map" Type="Self.DIAE_ud_src_btn_group_map" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_tag_group">
+        <PropertyRef Name="tgid" />
+      </Principal>
+      <Dependent Role="DIAE_ud_src_btn_group_map">
+        <PropertyRef Name="tgid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_ud_src_btn_group_map_DIAE_ud">
+    <End Role="DIAE_ud" Type="Self.DIAE_ud" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_ud_src_btn_group_map" Type="Self.DIAE_ud_src_btn_group_map" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_ud">
+        <PropertyRef Name="hid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_ud_src_btn_group_map">
+        <PropertyRef Name="btn_hid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_ud_src_btn_group_map_DIAE_ud_src_btn_group">
+    <End Role="DIAE_ud_src_btn_group" Type="Self.DIAE_ud_src_btn_group" Multiplicity="1" />
+    <End Role="DIAE_ud_src_btn_group_map" Type="Self.DIAE_ud_src_btn_group_map" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_ud_src_btn_group">
+        <PropertyRef Name="bgid" />
+      </Principal>
+      <Dependent Role="DIAE_ud_src_btn_group_map">
+        <PropertyRef Name="bgid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_udctrlprivmap_grp_id">
+    <End Role="DIAE_privgrp" Type="Self.DIAE_privgrp" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_udctrlprivmap" Type="Self.DIAE_udctrlprivmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_privgrp">
+        <PropertyRef Name="grp_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_udctrlprivmap">
+        <PropertyRef Name="grp_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_udctrlprivmap_hid">
+    <End Role="DIAE_ud" Type="Self.DIAE_ud" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_udctrlprivmap" Type="Self.DIAE_udctrlprivmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_ud">
+        <PropertyRef Name="hid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_udctrlprivmap">
+        <PropertyRef Name="hid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_udgroupdetail_groupid">
+    <End Role="DIAE_udgroup" Type="Self.DIAE_udgroup" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_udgroupdetail" Type="Self.DIAE_udgroupdetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_udgroup">
+        <PropertyRef Name="groupid" />
+      </Principal>
+      <Dependent Role="DIAE_udgroupdetail">
+        <PropertyRef Name="groupid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_udgroupmap_DIAE_udgroup">
+    <End Role="DIAE_udgroup" Type="Self.DIAE_udgroup" Multiplicity="1" />
+    <End Role="DIAE_udgroupmap" Type="Self.DIAE_udgroupmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_udgroup">
+        <PropertyRef Name="groupid" />
+      </Principal>
+      <Dependent Role="DIAE_udgroupmap">
+        <PropertyRef Name="groupid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_udgroupmap_hid">
+    <End Role="DIAE_ud" Type="Self.DIAE_ud" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_udgroupmap" Type="Self.DIAE_udgroupmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_ud">
+        <PropertyRef Name="hid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_udgroupmap">
+        <PropertyRef Name="hid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_udloopmap_egy_id">
+    <End Role="DIAE_energytype" Type="Self.DIAE_energytype" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_udloopmap" Type="Self.DIAE_udloopmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_energytype">
+        <PropertyRef Name="egy_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_udloopmap">
+        <PropertyRef Name="egy_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_udloopmap_hier_id">
+    <End Role="DIAE_hierarchy" Type="Self.DIAE_hierarchy" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_udloopmap" Type="Self.DIAE_udloopmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_hierarchy">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_udloopmap">
+        <PropertyRef Name="hier_id" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_udlooptagmap_tid">
+    <End Role="DIAE_tag" Type="Self.DIAE_tag" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_udlooptagmap" Type="Self.DIAE_udlooptagmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_tag">
+        <PropertyRef Name="tid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_udlooptagmap">
+        <PropertyRef Name="tid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_udlooptagmap_udloopmapid">
+    <End Role="DIAE_udloopmap" Type="Self.DIAE_udloopmap" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_udlooptagmap" Type="Self.DIAE_udlooptagmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_udloopmap">
+        <PropertyRef Name="udloopmapid" />
+      </Principal>
+      <Dependent Role="DIAE_udlooptagmap">
+        <PropertyRef Name="udloopmapid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <!--產生期間發現錯誤:
+警告 6035: 關聯性 'FK_DIAE_un_lang_unid' 在主要端上，有不屬於資料表索引鍵的資料行。已排除此關聯性。
+        <Association Name="FK_DIAE_un_lang_unid" />-->
+  <Association Name="FK_DIAE_us_log_pg">
+    <End Role="DIAE_privfunc" Type="Self.DIAE_privfunc" Multiplicity="1" />
+    <End Role="DIAE_us" Type="Self.DIAE_us" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_privfunc">
+        <PropertyRef Name="func_id" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_us">
+        <PropertyRef Name="log_pg" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_uspgmap_pgid">
+    <End Role="DIAE_pg" Type="Self.DIAE_pg" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_uspgmap" Type="Self.DIAE_uspgmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_pg">
+        <PropertyRef Name="pgid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_uspgmap">
+        <PropertyRef Name="pgid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_DIAE_uspgmap_uid">
+    <End Role="DIAE_us" Type="Self.DIAE_us" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="DIAE_uspgmap" Type="Self.DIAE_uspgmap" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="DIAE_us">
+        <PropertyRef Name="uid" />
+        <PropertyRef Name="kid" />
+      </Principal>
+      <Dependent Role="DIAE_uspgmap">
+        <PropertyRef Name="uid" />
+        <PropertyRef Name="kid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="ModelStoreContainer">
+    <EntitySet Name="DIAE_agouttagmap" EntityType="Self.DIAE_agouttagmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_agtagmap" EntityType="Self.DIAE_agtagmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_agusmap" EntityType="Self.DIAE_agusmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_alarmgroup" EntityType="Self.DIAE_alarmgroup" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_alm" EntityType="Self.DIAE_alm" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ast" EntityType="Self.DIAE_ast" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_bi" EntityType="Self.DIAE_bi" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_bii" EntityType="Self.DIAE_bii" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_biimap" EntityType="Self.DIAE_biimap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ch" EntityType="Self.DIAE_ch" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_cty_lang" EntityType="Self.DIAE_cty_lang" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_data_d" EntityType="Self.DIAE_data_d" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_data_h" EntityType="Self.DIAE_data_h" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_data_m" EntityType="Self.DIAE_data_m" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_data_y" EntityType="Self.DIAE_data_y" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_demand_mapping" EntityType="Self.DIAE_demand_mapping" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_demand_setting" EntityType="Self.DIAE_demand_setting" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ebmap" EntityType="Self.DIAE_ebmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ebsty" EntityType="Self.DIAE_ebsty" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ebsty_lang" EntityType="Self.DIAE_ebsty_lang" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ebty" EntityType="Self.DIAE_ebty" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ebty_lang" EntityType="Self.DIAE_ebty_lang" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ecchiermap" EntityType="Self.DIAE_ecchiermap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_eccoefficient" EntityType="Self.DIAE_eccoefficient" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_eccyearmonthlistmap" EntityType="Self.DIAE_eccyearmonthlistmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_energytype" EntityType="Self.DIAE_energytype" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_eq" EntityType="Self.DIAE_eq" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ft" EntityType="Self.DIAE_ft" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_hd" EntityType="Self.DIAE_hd" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_hd_cld" EntityType="Self.DIAE_hd_cld" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_hierarchy" EntityType="Self.DIAE_hierarchy" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_loopmap" EntityType="Self.DIAE_loopmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_paralist" EntityType="Self.DIAE_paralist" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_paralistmap" EntityType="Self.DIAE_paralistmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_pg" EntityType="Self.DIAE_pg" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_pgplay" EntityType="Self.DIAE_pgplay" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_privfunc" EntityType="Self.DIAE_privfunc" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_privfunc_lang" EntityType="Self.DIAE_privfunc_lang" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_privfuncmap" EntityType="Self.DIAE_privfuncmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_privgrp" EntityType="Self.DIAE_privgrp" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_privgrphiermap" EntityType="Self.DIAE_privgrphiermap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_privusergrp" EntityType="Self.DIAE_privusergrp" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_rlt" EntityType="Self.DIAE_rlt" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_script" EntityType="Self.DIAE_script" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_script_msg" EntityType="Self.DIAE_script_msg" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_slog" EntityType="Self.DIAE_slog" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_sts" EntityType="Self.DIAE_sts" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_tag" EntityType="Self.DIAE_tag" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_tag_group" EntityType="Self.DIAE_tag_group" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_tag_group_map" EntityType="Self.DIAE_tag_group_map" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_tcv" EntityType="Self.DIAE_tcv" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_tp_lang" EntityType="Self.DIAE_tp_lang" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ud" EntityType="Self.DIAE_ud" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ud_src_btn_group" EntityType="Self.DIAE_ud_src_btn_group" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_ud_src_btn_group_map" EntityType="Self.DIAE_ud_src_btn_group_map" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_udctrlprivmap" EntityType="Self.DIAE_udctrlprivmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_udgroup" EntityType="Self.DIAE_udgroup" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_udgroupdetail" EntityType="Self.DIAE_udgroupdetail" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_udgroupmap" EntityType="Self.DIAE_udgroupmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_udloopmap" EntityType="Self.DIAE_udloopmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_udlooptagmap" EntityType="Self.DIAE_udlooptagmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_un" EntityType="Self.DIAE_un" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_un_lang" EntityType="Self.DIAE_un_lang" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_us" EntityType="Self.DIAE_us" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_uspgmap" EntityType="Self.DIAE_uspgmap" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="DIAE_wl_lang" EntityType="Self.DIAE_wl_lang" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_DIAE_agouttagmap_tid" Association="Self.FK_DIAE_agouttagmap_tid">
+      <End Role="DIAE_tag" EntitySet="DIAE_tag" />
+      <End Role="DIAE_agouttagmap" EntitySet="DIAE_agouttagmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_agtagmap_agid" Association="Self.FK_DIAE_agtagmap_agid">
+      <End Role="DIAE_alarmgroup" EntitySet="DIAE_alarmgroup" />
+      <End Role="DIAE_agtagmap" EntitySet="DIAE_agtagmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_agtagmap_tid" Association="Self.FK_DIAE_agtagmap_tid">
+      <End Role="DIAE_tag" EntitySet="DIAE_tag" />
+      <End Role="DIAE_agtagmap" EntitySet="DIAE_agtagmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_agtoutagmap_agid" Association="Self.FK_DIAE_agtoutagmap_agid">
+      <End Role="DIAE_alarmgroup" EntitySet="DIAE_alarmgroup" />
+      <End Role="DIAE_agouttagmap" EntitySet="DIAE_agouttagmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_agusmap_agid" Association="Self.FK_DIAE_agusmap_agid">
+      <End Role="DIAE_alarmgroup" EntitySet="DIAE_alarmgroup" />
+      <End Role="DIAE_agusmap" EntitySet="DIAE_agusmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_agusmap_uid" Association="Self.FK_DIAE_agusmap_uid">
+      <End Role="DIAE_us" EntitySet="DIAE_us" />
+      <End Role="DIAE_agusmap" EntitySet="DIAE_agusmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_bi_bii_id" Association="Self.FK_DIAE_bi_bii_id">
+      <End Role="DIAE_bii" EntitySet="DIAE_bii" />
+      <End Role="DIAE_bi" EntitySet="DIAE_bi" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_bi_hier_id" Association="Self.FK_DIAE_bi_hier_id">
+      <End Role="DIAE_hierarchy" EntitySet="DIAE_hierarchy" />
+      <End Role="DIAE_bi" EntitySet="DIAE_bi" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_biimap_bii_id" Association="Self.FK_DIAE_biimap_bii_id">
+      <End Role="DIAE_bii" EntitySet="DIAE_bii" />
+      <End Role="DIAE_biimap" EntitySet="DIAE_biimap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_biimap_hier_id" Association="Self.FK_DIAE_biimap_hier_id">
+      <End Role="DIAE_hierarchy" EntitySet="DIAE_hierarchy" />
+      <End Role="DIAE_biimap" EntitySet="DIAE_biimap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_demand_mapping_control_tag" Association="Self.FK_DIAE_demand_mapping_control_tag">
+      <End Role="DIAE_tag" EntitySet="DIAE_tag" />
+      <End Role="DIAE_demand_mapping" EntitySet="DIAE_demand_mapping" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_demand_mapping_demand_tag" Association="Self.FK_DIAE_demand_mapping_demand_tag">
+      <End Role="DIAE_tag" EntitySet="DIAE_tag" />
+      <End Role="DIAE_demand_mapping" EntitySet="DIAE_demand_mapping" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_demand_mapping_hier_id" Association="Self.FK_DIAE_demand_mapping_hier_id">
+      <End Role="DIAE_hierarchy" EntitySet="DIAE_hierarchy" />
+      <End Role="DIAE_demand_mapping" EntitySet="DIAE_demand_mapping" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_demand_setting_DIAE_demand_setting" Association="Self.FK_DIAE_demand_setting_DIAE_demand_setting">
+      <End Role="DIAE_demand_setting" EntitySet="DIAE_demand_setting" />
+      <End Role="DIAE_demand_setting1" EntitySet="DIAE_demand_setting" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_demand_setting_DIAE_hierarchy" Association="Self.FK_DIAE_demand_setting_DIAE_hierarchy">
+      <End Role="DIAE_hierarchy" EntitySet="DIAE_hierarchy" />
+      <End Role="DIAE_demand_setting" EntitySet="DIAE_demand_setting" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_ebmap_ebstyid" Association="Self.FK_DIAE_ebmap_ebstyid">
+      <End Role="DIAE_ebsty" EntitySet="DIAE_ebsty" />
+      <End Role="DIAE_ebmap" EntitySet="DIAE_ebmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_ebmap_ebtyid" Association="Self.FK_DIAE_ebmap_ebtyid">
+      <End Role="DIAE_ebty" EntitySet="DIAE_ebty" />
+      <End Role="DIAE_ebmap" EntitySet="DIAE_ebmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_ebsty_ebsty_id" Association="Self.FK_DIAE_ebsty_ebsty_id">
+      <End Role="DIAE_ebsty" EntitySet="DIAE_ebsty" />
+      <End Role="DIAE_ebsty_lang" EntitySet="DIAE_ebsty_lang" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_ebty_ebty_id" Association="Self.FK_DIAE_ebty_ebty_id">
+      <End Role="DIAE_ebty" EntitySet="DIAE_ebty" />
+      <End Role="DIAE_ebty_lang" EntitySet="DIAE_ebty_lang" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_ecchiermap_eccid" Association="Self.FK_DIAE_ecchiermap_eccid">
+      <End Role="DIAE_eccoefficient" EntitySet="DIAE_eccoefficient" />
+      <End Role="DIAE_ecchiermap" EntitySet="DIAE_ecchiermap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_ecchiermap_hier_id" Association="Self.FK_DIAE_ecchiermap_hier_id">
+      <End Role="DIAE_hierarchy" EntitySet="DIAE_hierarchy" />
+      <End Role="DIAE_ecchiermap" EntitySet="DIAE_ecchiermap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_hd_id_cld" Association="Self.FK_DIAE_hd_id_cld">
+      <End Role="DIAE_hd_cld" EntitySet="DIAE_hd_cld" />
+      <End Role="DIAE_hd" EntitySet="DIAE_hd" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_hierarchy_id_cld" Association="Self.FK_DIAE_hierarchy_id_cld">
+      <End Role="DIAE_hd_cld" EntitySet="DIAE_hd_cld" />
+      <End Role="DIAE_hierarchy" EntitySet="DIAE_hierarchy" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_loopmap_DIAE_energytype_1" Association="Self.FK_DIAE_loopmap_DIAE_energytype_1">
+      <End Role="DIAE_energytype" EntitySet="DIAE_energytype" />
+      <End Role="DIAE_loopmap" EntitySet="DIAE_loopmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_loopmap_DIAE_hierarchy_1" Association="Self.FK_DIAE_loopmap_DIAE_hierarchy_1">
+      <End Role="DIAE_hierarchy" EntitySet="DIAE_hierarchy" />
+      <End Role="DIAE_loopmap" EntitySet="DIAE_loopmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_paralist_scid" Association="Self.FK_DIAE_paralist_scid">
+      <End Role="DIAE_script" EntitySet="DIAE_script" />
+      <End Role="DIAE_paralist" EntitySet="DIAE_paralist" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_paralistmap_sn" Association="Self.FK_DIAE_paralistmap_sn">
+      <End Role="DIAE_paralist" EntitySet="DIAE_paralist" />
+      <End Role="DIAE_paralistmap" EntitySet="DIAE_paralistmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_pg_hier_id" Association="Self.FK_DIAE_pg_hier_id">
+      <End Role="DIAE_hierarchy" EntitySet="DIAE_hierarchy" />
+      <End Role="DIAE_pg" EntitySet="DIAE_pg" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_pgplay_pgid" Association="Self.FK_DIAE_pgplay_pgid">
+      <End Role="DIAE_pg" EntitySet="DIAE_pg" />
+      <End Role="DIAE_pgplay" EntitySet="DIAE_pgplay" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_pgplay_uid" Association="Self.FK_DIAE_pgplay_uid">
+      <End Role="DIAE_us" EntitySet="DIAE_us" />
+      <End Role="DIAE_pgplay" EntitySet="DIAE_pgplay" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_privfunc_lang_func_id" Association="Self.FK_DIAE_privfunc_lang_func_id">
+      <End Role="DIAE_privfunc" EntitySet="DIAE_privfunc" />
+      <End Role="DIAE_privfunc_lang" EntitySet="DIAE_privfunc_lang" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_privfuncmap_func_id" Association="Self.FK_DIAE_privfuncmap_func_id">
+      <End Role="DIAE_privfunc" EntitySet="DIAE_privfunc" />
+      <End Role="DIAE_privfuncmap" EntitySet="DIAE_privfuncmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_privfuncmap_grp_id" Association="Self.FK_DIAE_privfuncmap_grp_id">
+      <End Role="DIAE_privgrp" EntitySet="DIAE_privgrp" />
+      <End Role="DIAE_privfuncmap" EntitySet="DIAE_privfuncmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_privgrphiermap_grp_id" Association="Self.FK_DIAE_privgrphiermap_grp_id">
+      <End Role="DIAE_privgrp" EntitySet="DIAE_privgrp" />
+      <End Role="DIAE_privgrphiermap" EntitySet="DIAE_privgrphiermap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_privgrphiermap_hier_id_1" Association="Self.FK_DIAE_privgrphiermap_hier_id_1">
+      <End Role="DIAE_hierarchy" EntitySet="DIAE_hierarchy" />
+      <End Role="DIAE_privgrphiermap" EntitySet="DIAE_privgrphiermap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_privusergrp_grp_id" Association="Self.FK_DIAE_privusergrp_grp_id">
+      <End Role="DIAE_privgrp" EntitySet="DIAE_privgrp" />
+      <End Role="DIAE_privusergrp" EntitySet="DIAE_privusergrp" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_privusergrp_uid" Association="Self.FK_DIAE_privusergrp_uid">
+      <End Role="DIAE_us" EntitySet="DIAE_us" />
+      <End Role="DIAE_privusergrp" EntitySet="DIAE_privusergrp" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_tag_group_map_DIAE_tag_group" Association="Self.FK_DIAE_tag_group_map_DIAE_tag_group">
+      <End Role="DIAE_tag_group" EntitySet="DIAE_tag_group" />
+      <End Role="DIAE_tag_group_map" EntitySet="DIAE_tag_group_map" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_ud_pgid" Association="Self.FK_DIAE_ud_pgid">
+      <End Role="DIAE_pg" EntitySet="DIAE_pg" />
+      <End Role="DIAE_ud" EntitySet="DIAE_ud" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_ud_src_btn_group_map_DIAE_tag_group" Association="Self.FK_DIAE_ud_src_btn_group_map_DIAE_tag_group">
+      <End Role="DIAE_tag_group" EntitySet="DIAE_tag_group" />
+      <End Role="DIAE_ud_src_btn_group_map" EntitySet="DIAE_ud_src_btn_group_map" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_ud_src_btn_group_map_DIAE_ud" Association="Self.FK_DIAE_ud_src_btn_group_map_DIAE_ud">
+      <End Role="DIAE_ud" EntitySet="DIAE_ud" />
+      <End Role="DIAE_ud_src_btn_group_map" EntitySet="DIAE_ud_src_btn_group_map" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_ud_src_btn_group_map_DIAE_ud_src_btn_group" Association="Self.FK_DIAE_ud_src_btn_group_map_DIAE_ud_src_btn_group">
+      <End Role="DIAE_ud_src_btn_group" EntitySet="DIAE_ud_src_btn_group" />
+      <End Role="DIAE_ud_src_btn_group_map" EntitySet="DIAE_ud_src_btn_group_map" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_udctrlprivmap_grp_id" Association="Self.FK_DIAE_udctrlprivmap_grp_id">
+      <End Role="DIAE_privgrp" EntitySet="DIAE_privgrp" />
+      <End Role="DIAE_udctrlprivmap" EntitySet="DIAE_udctrlprivmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_udctrlprivmap_hid" Association="Self.FK_DIAE_udctrlprivmap_hid">
+      <End Role="DIAE_ud" EntitySet="DIAE_ud" />
+      <End Role="DIAE_udctrlprivmap" EntitySet="DIAE_udctrlprivmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_udgroupdetail_groupid" Association="Self.FK_DIAE_udgroupdetail_groupid">
+      <End Role="DIAE_udgroup" EntitySet="DIAE_udgroup" />
+      <End Role="DIAE_udgroupdetail" EntitySet="DIAE_udgroupdetail" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_udgroupmap_DIAE_udgroup" Association="Self.FK_DIAE_udgroupmap_DIAE_udgroup">
+      <End Role="DIAE_udgroup" EntitySet="DIAE_udgroup" />
+      <End Role="DIAE_udgroupmap" EntitySet="DIAE_udgroupmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_udgroupmap_hid" Association="Self.FK_DIAE_udgroupmap_hid">
+      <End Role="DIAE_ud" EntitySet="DIAE_ud" />
+      <End Role="DIAE_udgroupmap" EntitySet="DIAE_udgroupmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_udloopmap_egy_id" Association="Self.FK_DIAE_udloopmap_egy_id">
+      <End Role="DIAE_energytype" EntitySet="DIAE_energytype" />
+      <End Role="DIAE_udloopmap" EntitySet="DIAE_udloopmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_udloopmap_hier_id" Association="Self.FK_DIAE_udloopmap_hier_id">
+      <End Role="DIAE_hierarchy" EntitySet="DIAE_hierarchy" />
+      <End Role="DIAE_udloopmap" EntitySet="DIAE_udloopmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_udlooptagmap_tid" Association="Self.FK_DIAE_udlooptagmap_tid">
+      <End Role="DIAE_tag" EntitySet="DIAE_tag" />
+      <End Role="DIAE_udlooptagmap" EntitySet="DIAE_udlooptagmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_udlooptagmap_udloopmapid" Association="Self.FK_DIAE_udlooptagmap_udloopmapid">
+      <End Role="DIAE_udloopmap" EntitySet="DIAE_udloopmap" />
+      <End Role="DIAE_udlooptagmap" EntitySet="DIAE_udlooptagmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_us_log_pg" Association="Self.FK_DIAE_us_log_pg">
+      <End Role="DIAE_privfunc" EntitySet="DIAE_privfunc" />
+      <End Role="DIAE_us" EntitySet="DIAE_us" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_uspgmap_pgid" Association="Self.FK_DIAE_uspgmap_pgid">
+      <End Role="DIAE_pg" EntitySet="DIAE_pg" />
+      <End Role="DIAE_uspgmap" EntitySet="DIAE_uspgmap" />
+    </AssociationSet>
+    <AssociationSet Name="FK_DIAE_uspgmap_uid" Association="Self.FK_DIAE_uspgmap_uid">
+      <End Role="DIAE_us" EntitySet="DIAE_us" />
+      <End Role="DIAE_uspgmap" EntitySet="DIAE_uspgmap" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

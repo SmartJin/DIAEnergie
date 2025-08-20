@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>App_Web_okrzymtg</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net461</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Data" />
+    <Reference Include="Lib.Domain" />
+    <Reference Include="App_Code">
+      <HintPath>..\..\..\de4doted\App_Code.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json" />
+    <Reference Include="Dapper" />
+    <Reference Include="API" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Net.Http">
+      <HintPath>C:\WINDOWS\Microsoft.NET\Framework64\v4.0.30319\System.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="NPOI" />
+    <Reference Include="clComputerBasic" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="NPOI.OOXML" />
+    <Reference Include="Sys" />
+    <Reference Include="System.Web.WebPages" />
+  </ItemGroup>
+</Project>
